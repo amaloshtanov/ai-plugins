@@ -1,0 +1,12 @@
+{
+  "name": "agent-memory",
+  "version": "0.1.0",
+  "description": "Общая файловая память для агентных клиентов",
+  "author": {
+    "name": "Aleksey Maloshtanov"
+  },
+  "hooks": "./hooks/codex.json",
+  "interface": {
+    "displayName": "Agent Memory"
+  }
+}

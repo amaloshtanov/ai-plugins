@@ -1,0 +1,19 @@
+{
+  "name": "amaloshtanov",
+  "owner": {
+    "name": "Aleksey Maloshtanov"
+  },
+  "description": "Плагины для агентных клиентов",
+  "plugins": [
+    {
+      "name": "agent-memory",
+      "source": "./agent-memory",
+      "description": "Общая файловая память для агентных клиентов"
+    },
+    {
+      "name": "agent-codecraft",
+      "source": "./agent-codecraft",
+      "description": "Правила, инженерные практики и специализированные агенты для качественной разработки программного обеспечения с ИИ"
+    }
+  ]
+}

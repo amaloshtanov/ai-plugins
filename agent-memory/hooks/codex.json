@@ -1,0 +1,75 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(?:.*\\.)?(Read|Edit|Write|MultiEdit|Grep|Glob|read_file|Bash|exec_command|shell_command|shell|apply_patch)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/common/project-index.cjs\" codex",
+            "timeout": 10,
+            "additionalContextLimit": 20000
+          }
+        ]
+      },
+      {
+        "matcher": "^(?:.*\\.)?(Read|read_file|Write|Edit|MultiEdit|apply_patch)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/common/write-guard.cjs\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "^(startup|resume|clear|compact|fork)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/common/session-start.cjs\" codex 1",
+            "timeout": 10,
+            "statusMessage": "Загрузка общей памяти"
+          },
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/common/session-start.cjs\" codex 2",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/common/session-start.cjs\" codex 3",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/common/session-start.cjs\" codex 4",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/common/session-start.cjs\" codex 5",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/common/session-start.cjs\" codex 6",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/common/session-start.cjs\" codex 7",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/common/project-index.cjs\" codex",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

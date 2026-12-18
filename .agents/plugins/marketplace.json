@@ -1,0 +1,29 @@
+{
+  "name": "amaloshtanov",
+  "plugins": [
+    {
+      "name": "agent-memory",
+      "source": {
+        "source": "local",
+        "path": "./agent-memory"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "agent-codecraft",
+      "source": {
+        "source": "local",
+        "path": "./agent-codecraft"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

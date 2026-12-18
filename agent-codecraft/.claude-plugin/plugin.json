@@ -1,0 +1,7 @@
+{
+  "name": "agent-codecraft",
+  "displayName": "Agent Codecraft",
+  "version": "0.1.0",
+  "description": "Правила, инженерные практики и специализированные агенты для качественной разработки программного обеспечения с ИИ",
+  "hooks": "./hooks/claude-code.json"
+}

@@ -1,0 +1,15 @@
+{
+  "memoryRoot": "~/.agent-memory",
+  "projects": [
+  ],
+  "startup": {
+    "loadRootIndex": true,
+    "loadSharedIndex": true
+  },
+  "writing": {
+    "mode": "autonomous"
+  },
+  "diagnostics": {
+    "verbose": false
+  }
+}

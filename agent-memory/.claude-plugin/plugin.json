@@ -1,0 +1,10 @@
+{
+  "name": "agent-memory",
+  "displayName": "Agent Memory",
+  "version": "0.1.0",
+  "description": "Общая файловая память для агентных клиентов",
+  "author": {
+    "name": "Aleksey Maloshtanov"
+  },
+  "hooks": "./hooks/claude-code.json"
+}
