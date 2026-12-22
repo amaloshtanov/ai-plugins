@@ -1,0 +1,52 @@
+{
+  "lsp": {
+    "php": {
+      "command": ["intelephense", "--stdio"],
+      "initialization": {
+        "settings": {
+          "intelephense": {
+            "diagnostics": {
+              "run": "onSave"
+            }
+          }
+        }
+      }
+    },
+    "vue": {
+      "command": ["vue-language-server", "--stdio"],
+      "initialization": {
+        "typescript": {
+          "tsdk": "/path/to/typescript/lib"
+        },
+        "vue": {
+          "hybridMode": false
+        }
+      }
+    },
+    "typescript": {
+      "command": ["vtsls", "--stdio"],
+      "initialization": {
+        "settings": {
+          "vtsls": {
+            "autoUseWorkspaceTsdk": true,
+            "tsserver": {
+              "globalPlugins": [
+                {
+                  "name": "@vue/typescript-plugin",
+                  "location": "/path/to/node_modules/@vue/typescript-plugin",
+                  "languages": ["vue"],
+                  "configNamespace": "typescript",
+                  "enableForWorkspaceTypeScriptVersions": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "bash": {
+      "command": ["bash-language-server", "start"],
+      "extensions": [".sh", ".bash"]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "PostCompact": [
+      {
+        "matcher": "manual|auto",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/runtime/start.mjs\" hook post-compact",
+            "timeout": 5,
+            "statusMessage": "Codex LSP — сброс кеша диагностики"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^(apply_patch|write|Write|edit|Edit|multi_edit|multiedit|MultiEdit)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/runtime/start.mjs\" hook post-tool-use",
+            "timeout": 60,
+            "statusMessage": "Codex LSP — проверка диагностики"
+          }
+        ]
+      }
+    ]
+  }
+}

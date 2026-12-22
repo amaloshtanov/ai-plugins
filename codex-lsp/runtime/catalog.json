@@ -1,0 +1,357 @@
+{
+  "servers": {
+    "typescript": {
+      "command": ["typescript-language-server", "--stdio"],
+      "extensions": [".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs", ".mts", ".cts"],
+      "initialization": {
+        "tsserver": {
+          "useSyntaxServer": "never"
+        },
+        "disableAutomaticTypingAcquisition": true
+      },
+      "installHint": "npm install -g typescript-language-server typescript"
+    },
+    "deno": {
+      "command": ["deno", "lsp"],
+      "extensions": [".ts", ".tsx", ".js", ".jsx", ".mjs"],
+      "installHint": "Install Deno from https://deno.land"
+    },
+    "vue": {
+      "command": ["vue-language-server", "--stdio"],
+      "extensions": [".vue"],
+      "installHint": "npm install -g @vue/language-server"
+    },
+    "eslint": {
+      "command": ["vscode-eslint-language-server", "--stdio"],
+      "extensions": [".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs", ".mts", ".cts", ".vue"],
+      "installHint": "npm install -g vscode-langservers-extracted"
+    },
+    "oxlint": {
+      "command": ["oxlint", "--lsp"],
+      "extensions": [".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs", ".mts", ".cts", ".vue", ".astro", ".svelte"],
+      "installHint": "npm install -g oxlint"
+    },
+    "biome": {
+      "command": ["biome", "lsp-proxy", "--stdio"],
+      "extensions": [".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs", ".mts", ".cts", ".json", ".jsonc", ".vue", ".astro", ".svelte", ".css", ".graphql", ".gql", ".html"],
+      "installHint": "npm install -g @biomejs/biome"
+    },
+    "gopls": {
+      "command": ["gopls"],
+      "extensions": [".go"],
+      "installHint": "go install golang.org/x/tools/gopls@latest"
+    },
+    "ruby-lsp": {
+      "command": ["ruby-lsp"],
+      "extensions": [".rb", ".rake", ".gemspec", ".ru"],
+      "installHint": "gem install ruby-lsp"
+    },
+    "basedpyright": {
+      "command": ["basedpyright-langserver", "--stdio"],
+      "extensions": [".py", ".pyi"],
+      "installHint": "pip install basedpyright"
+    },
+    "pyright": {
+      "command": ["pyright-langserver", "--stdio"],
+      "extensions": [".py", ".pyi"],
+      "installHint": "pip install pyright"
+    },
+    "ty": {
+      "command": ["ty", "server"],
+      "extensions": [".py", ".pyi"],
+      "installHint": "pip install ty"
+    },
+    "ruff": {
+      "command": ["ruff", "server"],
+      "extensions": [".py", ".pyi"],
+      "installHint": "pip install ruff"
+    },
+    "elixir-ls": {
+      "command": ["elixir-ls"],
+      "extensions": [".ex", ".exs"],
+      "installHint": "See https://github.com/elixir-lsp/elixir-ls"
+    },
+    "zls": {
+      "command": ["zls"],
+      "extensions": [".zig", ".zon"],
+      "installHint": "See https://github.com/zigtools/zls"
+    },
+    "csharp": {
+      "command": ["csharp-ls"],
+      "extensions": [".cs"],
+      "installHint": "dotnet tool install -g csharp-ls"
+    },
+    "fsharp": {
+      "command": ["fsautocomplete"],
+      "extensions": [".fs", ".fsi", ".fsx", ".fsscript"],
+      "installHint": "dotnet tool install -g fsautocomplete"
+    },
+    "sourcekit-lsp": {
+      "command": ["sourcekit-lsp"],
+      "extensions": [".swift", ".m", ".mm"],
+      "installHint": "Included with Xcode or Swift toolchain"
+    },
+    "rust": {
+      "command": ["rust-analyzer"],
+      "extensions": [".rs"],
+      "installHint": "Install rust-analyzer and ensure it is in PATH. If using rustup: rustup component add rust-analyzer. If rust-analyzer exits while loading rust-src: rustup component remove rust-src && rustup component add rust-src."
+    },
+    "clangd": {
+      "command": ["clangd", "--background-index", "--clang-tidy"],
+      "extensions": [".c", ".cpp", ".cc", ".cxx", ".c++", ".h", ".hpp", ".hh", ".hxx", ".h++"],
+      "installHint": "See https://clangd.llvm.org/installation"
+    },
+    "svelte": {
+      "command": ["svelteserver", "--stdio"],
+      "extensions": [".svelte"],
+      "installHint": "npm install -g svelte-language-server"
+    },
+    "astro": {
+      "command": ["astro-ls", "--stdio"],
+      "extensions": [".astro"],
+      "installHint": "npm install -g @astrojs/language-server"
+    },
+    "bash": {
+      "command": ["bash-language-server", "start"],
+      "extensions": [".sh", ".bash", ".zsh", ".ksh"],
+      "installHint": "npm install -g bash-language-server"
+    },
+    "bash-ls": {
+      "command": ["bash-language-server", "start"],
+      "extensions": [".sh", ".bash", ".zsh", ".ksh"],
+      "installHint": "npm install -g bash-language-server"
+    },
+    "jdtls": {
+      "command": ["jdtls"],
+      "extensions": [".java"],
+      "installHint": "See https://github.com/eclipse-jdtls/eclipse.jdt.ls"
+    },
+    "yaml-ls": {
+      "command": ["yaml-language-server", "--stdio"],
+      "extensions": [".yaml", ".yml"],
+      "installHint": "npm install -g yaml-language-server"
+    },
+    "lua-ls": {
+      "command": ["lua-language-server"],
+      "extensions": [".lua"],
+      "installHint": "See https://github.com/LuaLS/lua-language-server"
+    },
+    "php": {
+      "command": ["intelephense", "--stdio"],
+      "extensions": [".php"],
+      "installHint": "npm install -g intelephense"
+    },
+    "dart": {
+      "command": ["dart", "language-server", "--lsp"],
+      "extensions": [".dart"],
+      "installHint": "Included with Dart SDK"
+    },
+    "terraform": {
+      "command": ["terraform-ls", "serve"],
+      "extensions": [".tf", ".tfvars"],
+      "installHint": "See https://github.com/hashicorp/terraform-ls"
+    },
+    "terraform-ls": {
+      "command": ["terraform-ls", "serve"],
+      "extensions": [".tf", ".tfvars"],
+      "installHint": "See https://github.com/hashicorp/terraform-ls"
+    },
+    "prisma": {
+      "command": ["prisma", "language-server"],
+      "extensions": [".prisma"],
+      "installHint": "npm install -g prisma"
+    },
+    "ocaml-lsp": {
+      "command": ["ocamllsp"],
+      "extensions": [".ml", ".mli"],
+      "installHint": "opam install ocaml-lsp-server"
+    },
+    "texlab": {
+      "command": ["texlab"],
+      "extensions": [".tex", ".bib"],
+      "installHint": "See https://github.com/latex-lsp/texlab"
+    },
+    "dockerfile": {
+      "command": ["docker-langserver", "--stdio"],
+      "extensions": [".dockerfile"],
+      "installHint": "npm install -g dockerfile-language-server-nodejs"
+    },
+    "gleam": {
+      "command": ["gleam", "lsp"],
+      "extensions": [".gleam"],
+      "installHint": "See https://gleam.run/getting-started/installing/"
+    },
+    "clojure-lsp": {
+      "command": ["clojure-lsp", "listen"],
+      "extensions": [".clj", ".cljs", ".cljc", ".edn"],
+      "installHint": "See https://clojure-lsp.io/installation/"
+    },
+    "nixd": {
+      "command": ["nixd"],
+      "extensions": [".nix"],
+      "installHint": "nix profile install nixpkgs#nixd"
+    },
+    "tinymist": {
+      "command": ["tinymist"],
+      "extensions": [".typ", ".typc"],
+      "installHint": "See https://github.com/Myriad-Dreamin/tinymist"
+    },
+    "haskell-language-server": {
+      "command": ["haskell-language-server-wrapper", "--lsp"],
+      "extensions": [".hs", ".lhs"],
+      "installHint": "ghcup install hls"
+    },
+    "kotlin-ls": {
+      "command": ["kotlin-lsp", "--stdio"],
+      "extensions": [".kt", ".kts"],
+      "installHint": "See https://github.com/Kotlin/kotlin-lsp"
+    },
+    "julials": {
+      "command": ["julia", "--startup-file=no", "--history-file=no", "-e", "using LanguageServer; runserver()"],
+      "extensions": [".jl"],
+      "installHint": "julia -e 'using Pkg; Pkg.add(\"LanguageServer\")'"
+    },
+    "razor": {
+      "command": ["roslyn-language-server", "--stdio"],
+      "extensions": [".razor", ".cshtml"],
+      "installHint": "Razor runs through the Roslyn language server (cohosting). Install: dotnet tool install -g roslyn-language-server --prerelease (requires v5.8.0+). See https://github.com/dotnet/razor"
+    }
+  },
+  "languageIds": {
+    ".abap": "abap",
+    ".bat": "bat",
+    ".bib": "bibtex",
+    ".bibtex": "bibtex",
+    ".clj": "clojure",
+    ".cljs": "clojure",
+    ".cljc": "clojure",
+    ".edn": "clojure",
+    ".coffee": "coffeescript",
+    ".c": "c",
+    ".cpp": "cpp",
+    ".cxx": "cpp",
+    ".cc": "cpp",
+    ".c++": "cpp",
+    ".cs": "csharp",
+    ".css": "css",
+    ".d": "d",
+    ".pas": "pascal",
+    ".pascal": "pascal",
+    ".diff": "diff",
+    ".patch": "diff",
+    ".dart": "dart",
+    ".dockerfile": "dockerfile",
+    ".ex": "elixir",
+    ".exs": "elixir",
+    ".erl": "erlang",
+    ".hrl": "erlang",
+    ".fs": "fsharp",
+    ".fsi": "fsharp",
+    ".fsx": "fsharp",
+    ".fsscript": "fsharp",
+    ".gitcommit": "git-commit",
+    ".gitrebase": "git-rebase",
+    ".go": "go",
+    ".groovy": "groovy",
+    ".gleam": "gleam",
+    ".hbs": "handlebars",
+    ".handlebars": "handlebars",
+    ".hs": "haskell",
+    ".html": "html",
+    ".htm": "html",
+    ".ini": "ini",
+    ".java": "java",
+    ".jl": "julia",
+    ".js": "javascript",
+    ".jsx": "javascriptreact",
+    ".json": "json",
+    ".jsonc": "jsonc",
+    ".tex": "latex",
+    ".latex": "latex",
+    ".less": "less",
+    ".lua": "lua",
+    ".makefile": "makefile",
+    "makefile": "makefile",
+    ".md": "markdown",
+    ".markdown": "markdown",
+    ".m": "objective-c",
+    ".mm": "objective-cpp",
+    ".pl": "perl",
+    ".pm": "perl",
+    ".pm6": "perl6",
+    ".php": "php",
+    ".ps1": "powershell",
+    ".psm1": "powershell",
+    ".pug": "jade",
+    ".jade": "jade",
+    ".py": "python",
+    ".pyi": "python",
+    ".r": "r",
+    ".cshtml": "razor",
+    ".razor": "razor",
+    ".rb": "ruby",
+    ".rake": "ruby",
+    ".gemspec": "ruby",
+    ".ru": "ruby",
+    ".erb": "erb",
+    ".html.erb": "erb",
+    ".js.erb": "erb",
+    ".css.erb": "erb",
+    ".json.erb": "erb",
+    ".rs": "rust",
+    ".scss": "scss",
+    ".sass": "sass",
+    ".scala": "scala",
+    ".shader": "shaderlab",
+    ".sh": "shellscript",
+    ".bash": "shellscript",
+    ".zsh": "shellscript",
+    ".ksh": "shellscript",
+    ".sql": "sql",
+    ".svelte": "svelte",
+    ".swift": "swift",
+    ".ts": "typescript",
+    ".tsx": "typescriptreact",
+    ".mts": "typescript",
+    ".cts": "typescript",
+    ".mtsx": "typescriptreact",
+    ".ctsx": "typescriptreact",
+    ".xml": "xml",
+    ".xsl": "xsl",
+    ".yaml": "yaml",
+    ".yml": "yaml",
+    ".mjs": "javascript",
+    ".cjs": "javascript",
+    ".vue": "vue",
+    ".zig": "zig",
+    ".zon": "zig",
+    ".astro": "astro",
+    ".ml": "ocaml",
+    ".mli": "ocaml",
+    ".tf": "terraform",
+    ".tfvars": "terraform-vars",
+    ".hcl": "hcl",
+    ".nix": "nix",
+    ".typ": "typst",
+    ".typc": "typst",
+    ".ets": "typescript",
+    ".lhs": "haskell",
+    ".kt": "kotlin",
+    ".kts": "kotlin",
+    ".prisma": "prisma",
+    ".h": "c",
+    ".hpp": "cpp",
+    ".hh": "cpp",
+    ".hxx": "cpp",
+    ".h++": "cpp",
+    ".objc": "objective-c",
+    ".objcpp": "objective-cpp",
+    ".fish": "fish",
+    ".graphql": "graphql",
+    ".gql": "graphql"
+  },
+  "filenames": {
+    "Dockerfile": ".dockerfile",
+    "Containerfile": ".dockerfile"
+  }
+}
