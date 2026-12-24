@@ -1,0 +1,9 @@
+{
+  "name": "lsp-servers",
+  "displayName": "Vue 2.7 & TypeScript Language Servers",
+  "author": {
+      "name": "Aleksey Maloshtanov"
+  },
+  "version": "0.2.0",
+  "description": "Языковые сервера для работы с Vue 2.7 с Composition API, TypeScript и JavaScript"
+}

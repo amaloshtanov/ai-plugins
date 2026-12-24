@@ -1,0 +1,28 @@
+{
+  "name": "vue27-lsp-servers",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Серверы Vue 2.7 и TypeScript для Claude Code и Codex LSP",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "bin": {
+    "vue27-language-server": "vue/volar.js",
+    "vue27-vtsls": "vue/vtsls.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@volar/language-server": "2.4.15",
+    "@vue/language-core": "2.2.12",
+    "@vue/language-server": "2.2.12",
+    "@vue/typescript-plugin": "2.2.12",
+    "@vtsls/language-server": "0.3.0",
+    "@vtsls/language-service": "0.3.0",
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "vscode-jsonrpc": "10.0.2",
+    "vue": "2.7.16"
+  }
+}

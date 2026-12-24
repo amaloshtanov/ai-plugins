@@ -1,10 +1,13 @@
 {
   "name": "agent-codecraft",
+  "interface": {
+    "displayName": "Agent Codecraft"
+  },
+  "author": {
+    "name": "Aleksey Maloshtanov"
+  },
   "version": "0.1.0",
   "description": "Правила, инженерные практики и специализированные агенты для качественной разработки программного обеспечения с ИИ",
   "skills": "./skills/",
-  "hooks": "./hooks/codex.json",
-  "interface": {
-    "displayName": "Agent Codecraft"
-  }
+  "hooks": "./hooks/codex.json"
 }

@@ -1,11 +1,14 @@
 {
   "name": "codex-lsp",
+  "interface": {
+    "displayName": "Codex LSP"
+  },
+  "author": {
+    "name": "Aleksey Maloshtanov"
+  },
   "version": "0.1.1",
   "description": "Навигация по коду и автоматическая диагностика через установленные языковые серверы",
   "skills": "./skills/",
   "hooks": "./hooks/codex.json",
-  "mcpServers": "./.mcp.json",
-  "interface": {
-    "displayName": "Codex LSP"
-  }
+  "mcpServers": "./.mcp.json"
 }

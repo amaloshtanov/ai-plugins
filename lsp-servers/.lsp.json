@@ -1,0 +1,19 @@
+{
+  "vue27": {
+    "command": "vue27-language-server",
+    "args": ["--stdio"],
+    "extensionToLanguage": { ".vue": "vue" }
+  },
+  "vue27-typescript": {
+    "command": "vue27-vtsls",
+    "args": ["--stdio"],
+    "extensionToLanguage": {
+      ".ts": "typescript",
+      ".mts": "typescript",
+      ".cts": "typescript",
+      ".js": "javascript",
+      ".mjs": "javascript",
+      ".cjs": "javascript"
+    }
+  }
+}

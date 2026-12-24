@@ -1,0 +1,14 @@
+{
+  "lsp": {
+    "vue": {
+      "command": ["vue27-language-server", "--stdio"],
+      "extensions": [".vue"],
+      "priority": 100
+    },
+    "typescript": {
+      "command": ["vue27-vtsls", "--stdio"],
+      "extensions": [".ts", ".tsx", ".mts", ".cts", ".js", ".jsx", ".mjs", ".cjs"],
+      "priority": 100
+    }
+  }
+}
